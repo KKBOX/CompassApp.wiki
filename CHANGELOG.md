@@ -1,7 +1,11 @@
-LATEST:
+LATEST (1.2):
 
 * [UPDATE] Use JRuby 1.6.0 (faster)
-* [UPDATE] Use native FSEvent (faster and less CPU usage) in Snow Leopard 
+* [UPDATE] Use native FSEvent (faster and less CPU usage) in Snow Leopard
+* [UPDATE] Notification and log file is configurable
+* [UPDATE] Use Compass 0.11.beta.5 by default. User can still change to Compass 0.10.6, or use own gem path in preferences
+* [UPDATE] Added WEBrick support
+* [UPDATE] Added livereload support
 
 1.1: 2011-01-13
 
