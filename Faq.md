@@ -21,6 +21,14 @@ You can also specify your own gem path if you want.
 
 You can uncheck "Log File" option in Preference > Notification.
 
+## How do I remove the line comment in CSS?
+
+You can add "line_comments = false" in config.rb, and re-watch the project folder.
+
+## How do I generate minified CSS?
+
+You can add "output_style = :compressed" in config.rb, and re-watch the project folder.
+
 ## What is WEBrick?
 
 WEBrick is a tiny web server and good for development & testing purpose.
