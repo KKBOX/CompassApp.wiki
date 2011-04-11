@@ -4,3 +4,4 @@ Welcome to the CompassApp wiki!
 * [[Tips]]
 * [[CHANGELOG]]
 * [[Help]]
+* [[Install livereload]]
