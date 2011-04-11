@@ -41,4 +41,4 @@ We have included WEBrick in Compass.app 1.2, it can run WEBrick when you watch a
 
 We have included livereload in Compass.app 1.2, it can run livereload when you watch a project folder.
 
-You have to install [[livereload browsers extensions]] to use this feature.
+You have to install a [[livereload browser extension]] to use this feature.
