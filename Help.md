@@ -29,9 +29,9 @@ You can add "line_comments = false" in config.rb, and re-watch the project folde
 
 You can add "output_style = :compressed" in config.rb, and re-watch the project folder.
 
-## What is WEBrick?
+## What web server does you use?
 
-WEBrick is a tiny web server and good for development & testing purpose.
+We use WEBrick, which is a tiny web server and good for development & testing purpose.
 
 We have included WEBrick in Compass.app 1.2, it can run WEBrick when you watch a project folder.
 
@@ -41,8 +41,4 @@ We have included WEBrick in Compass.app 1.2, it can run WEBrick when you watch a
 
 We have included livereload in Compass.app 1.2, it can run livereload when you watch a project folder.
 
-You have to install browser extension, and enable it after watching:
-
-* Safari: [Download LiveReload 1.6.1 extension](https://github.com/downloads/mockko/livereload/LiveReload-1.6.1.safariextz). Double-click it and confirm installation.
-* [Chrome](https://chrome.google.com/extensions/detail/jnihajbhpnppcggbcgedagnkighmdlei)
-* [Firefox 4](https://addons.mozilla.org/zh-TW/firefox/addon/livereload/)
+You have to install [[livereload browsers extensions]] to use this feature.
