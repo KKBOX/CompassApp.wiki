@@ -1,4 +1,6 @@
-LATEST (1.2):
+LATEST:
+
+1.2: 2011-04-11
 
 * [UPDATE] Use JRuby 1.6.0 (faster)
 * [UPDATE] Use native FSEvent (faster and less CPU usage) in Snow Leopard
