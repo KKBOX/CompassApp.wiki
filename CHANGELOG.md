@@ -4,8 +4,11 @@ LATEST:
 
 * [UPDATE] Use JRuby 1.6.1
 * [UPDATE] Use Sass 3.11.1 and Compass 0.11.1
-* [UPDATE] Use compass-html5-boilerplate 0.33
+* [UPDATE] Use compass-html5-boilerplate 0.33 (HTML5Boilerplate 1.0)
 * [FIXES] Bugs when load compass extensions
+* [FIXES] Memory leak issues in Windows/Linux
+* [FIXES] Use event-machine gem in user's specific gem path instead of our own java version
+* [FIXES] Stop rb-fsevent process correctly in Mac OS X
 
 1.2: 2011-04-11
 
