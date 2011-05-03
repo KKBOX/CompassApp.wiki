@@ -1,5 +1,12 @@
 LATEST:
 
+1.3: 2011-05-03
+
+* [UPDATE] Use JRuby 1.6.1
+* [UPDATE] Use Sass 3.11.1 and Compass 0.11.1
+* [UPDATE] Use compass-html5-boilerplate 0.33
+* [FIXES] Bugs when load compass extensions
+
 1.2: 2011-04-11
 
 * [UPDATE] Use JRuby 1.6.0 (faster)
