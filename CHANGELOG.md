@@ -8,7 +8,7 @@ LATEST:
 * [FIXES] Bugs when load compass extensions
 * [FIXES] Memory leak issues in Windows/Linux
 * [FIXES] Use event-machine gem in user's specific gem path instead of our own java version
-* [FIXES] Stop rb-fsevent process correctly in Mac OS X
+* [FIXES] Ensure rb-fsevent process stop correctly in Mac OS X
 
 1.2: 2011-04-11
 
