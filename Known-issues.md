@@ -1,0 +1,1 @@
+* Compass.app does not support windows network address like //xxxxx/xxx/xxx. #21
