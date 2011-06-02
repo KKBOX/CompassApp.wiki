@@ -1,5 +1,11 @@
 LATEST:
 
+1.4: 2011-06-03
+
+* [UPDATE] Use compass-html5-boilerplate v1.0.0 in Compass 0.11 environment
+* [FIXES] Support Mac OS X 10.5
+* [FIXES] Support Windows 64bit version
+
 1.3: 2011-05-03
 
 * [UPDATE] Use JRuby 1.6.1
