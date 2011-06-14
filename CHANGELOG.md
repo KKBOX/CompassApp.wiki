@@ -1,5 +1,7 @@
 LATEST:
 
+* [UPDATE] Compass.app can change output style, line_comments and debug_info in GUI #4, #10
+
 1.4: 2011-06-03
 
 * [UPDATE] Use compass-html5-boilerplate v1.0.0 in Compass 0.11 environment
