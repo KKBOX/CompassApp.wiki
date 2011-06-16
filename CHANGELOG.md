@@ -1,6 +1,13 @@
 LATEST:
 
-* [UPDATE] Compass.app can change output style, line_comments and debug_info in GUI #4, #10
+1.5: 2011-06-16
+
+* [UPDATE] User can set Sass output style, line comment, and debug_info options in GUI #4, #10
+* [UPDATE] User can clean history items in preferences
+* [UPDATE] User can clean and compile a project
+* [UPDATE] Drop Compass 0.10 support
+* [UPDATE] Use JRuby 1.6.2
+* [UPDATE] Use Compass 0.11.3
 
 1.4: 2011-06-03
 
