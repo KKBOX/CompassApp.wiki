@@ -1,1 +1,2 @@
 * Compass.app does not support windows network address like //xxxxx/xxx/xxx. #21
+* Compass.app 1.5 use Compass 0.11.3, which changes the way to cache. Please run "Clean & Compile" first if you have any weird problem.
