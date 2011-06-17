@@ -10,12 +10,7 @@ Compass.app is written in JRuby, so you must install JRE(Java Runtime Environmen
 
 ## What version of Sass/Compass do you run?
 
-Compass.app 1.2 includes two Compass versions:
-
-* Sass 3.1.0.alpha + Compass 0.11.beta.5 (new default)
-* Sass 3.0.24 + Compass 0.10.6 (stable version, older syntax)
-
-You can also specify your own gem path if you want.
+Compass.app 1.5 runs Sass 3.1.2 + Compass 0.11.3. You can also specify your own gem path if you want.
 
 ## I do not need compass_app_log.txt, how do I remove it?
 
@@ -33,12 +28,16 @@ You can add "output_style = :compressed" in config.rb, and re-watch the project 
 
 We use WEBrick, which is a tiny web server and good for development & testing purpose.
 
-We have included WEBrick in Compass.app 1.2, it can run WEBrick when you watch a project folder.
+Compass.app can run WEBrick when you watch a project folder.
 
 ## What it livereload?
 
 [livereload](https://github.com/mockko/livereload) applies CSS/JS changes to Safari or Chrome w/o reloading the page (and autoreloads the page when HTML changes).
 
-We have included livereload in Compass.app 1.2, it can run livereload when you watch a project folder.
+Compass.app can run livereload when you watch a project folder.
 
 You have to install a [[livereload browser extension]] to use this feature.
+
+## My css/sprite/... seems misbehave after Compass.app 1.5 update
+
+Compass.app 1.5 uses Compass 0.11.3, which updates its cache mechanism. Please run "Clean & Compile" to fix it.
