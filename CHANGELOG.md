@@ -1,5 +1,8 @@
 LATEST:
 
+* [UPDATE] Update run.sh in Linux version. Thanks Hans Staugaard
+* [FIXES] User can install compass in path contains whitespace like "Program Files" now #23
+
 1.5: 2011-06-16
 
 * [UPDATE] User can set Sass output style, line comment, and debug_info options in GUI #4, #10
