@@ -1,6 +1,6 @@
 LATEST:
 
-* [UPDATE] Update run.sh in Linux version. Thanks Hans Staugaard
+* [UPDATE] Update run.sh in Linux version. Thanks @hstaugaard
 * [FIXES] User can install compass in path contains whitespace like "Program Files" now #23
 
 1.5: 2011-06-16
