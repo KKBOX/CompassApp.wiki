@@ -32,7 +32,7 @@ Windows:
 * Download extensions on Github, unzip it, and throw it into the folder.
 * Restart Compass.app
 
-Linux( with Gnome ):
+Linux with Gnome :
 
 * Open "Terminal"
 * Create folder:
