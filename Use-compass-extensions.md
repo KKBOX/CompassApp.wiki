@@ -20,7 +20,7 @@ Mac:
 
 Windows:
 
-* Open "cmd.exe"
+* Open "Command Prompt"
 * Create folder:
 
     `mkdir "%HOMEPATH%\.compass\extensions"`
