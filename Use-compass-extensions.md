@@ -25,9 +25,23 @@ Windows:
 
     `mkdir "%HOMEPATH%\.compass\extensions"`
 
-* Open the folder in Finder:
+* Open the folder in Explorer:
 
     `c:\WINDOWS\explorer.exe "%HOMEPATH%\.compass\extensions"`
+
+* Download extensions on Github, unzip it, and throw it into the folder.
+* Restart Compass.app
+
+Linux( with Gnome ):
+
+* Open "Terminal"
+* Create folder:
+
+    `mkdir -p ~/.compass/extensions`
+
+* Open the folder in Nautilus:
+
+    `nautilus ~/.compass/extensions`
 
 * Download extensions on Github, unzip it, and throw it into the folder.
 * Restart Compass.app
