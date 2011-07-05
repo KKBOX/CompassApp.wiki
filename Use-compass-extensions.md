@@ -17,3 +17,13 @@ Mac:
 
 * Download extensions on Github, unzip it, and throw it into the folder.
 * Restart Compass.app
+
+Windows:
+
+* Open "cmd.exe"
+* Create folder:
+
+    `mkdir -p .compass/extensions`
+
+* Download extensions on Github, unzip it, and throw it into the folder.
+* Restart Compass.app
