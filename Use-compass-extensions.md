@@ -23,11 +23,11 @@ Windows:
 * Open "cmd.exe"
 * Create folder:
 
-    `mkdir .compass\extensions`
+    `mkdir "%HOMEPATH%\.compass\extensions"`
 
 * Open the folder in Finder:
 
-    `c:\WINDOWS\explorer.exe ~/.compass/extensions`
+    `c:\WINDOWS\explorer.exe "%HOMEPATH%\.compass\extensions"`
 
 * Download extensions on Github, unzip it, and throw it into the folder.
 * Restart Compass.app
