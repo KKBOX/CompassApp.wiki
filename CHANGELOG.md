@@ -1,7 +1,13 @@
 LATEST:
 
+1.6: 2011-7-11
+
+* [UPDATE] Use JRuby 1.6.3
+* [UPDATE] Use Sass 3.1.4
+* [UPDATE] Use Compass 0.11.5
 * [UPDATE] Update run.sh in Linux version. Thanks @hstaugaard
 * [FIXES] User can install compass in path contains whitespace like "Program Files" now #23
+* [FIXES] fixes require issue #25
 
 1.5: 2011-06-16
 
