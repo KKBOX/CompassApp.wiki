@@ -1,5 +1,9 @@
 LATEST:
 
+1.7: 2011-7-22
+
+* [UPDATE] OS X Lion Support
+
 1.6: 2011-7-11
 
 * [UPDATE] Use JRuby 1.6.3
