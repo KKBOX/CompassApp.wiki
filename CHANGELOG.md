@@ -1,5 +1,11 @@
 LATEST:
 
+* [UPDATE] User can choose to use Sass or SCSS in preferences
+* [UPDATE] UI Change in preferences
+* [UPDATE] Use JRuby 1.6.4
+* [UPDATE] Use Sass 3.1.7
+* [FIXES] Update em-websocket to make livereload work with new WebSocket protocol
+
 1.7: 2011-7-22
 
 * [UPDATE] OS X Lion Support
