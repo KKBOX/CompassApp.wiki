@@ -1,5 +1,7 @@
 LATEST:
 
+1.8: 2011-8-27
+
 * [UPDATE] User can choose to use Sass or SCSS in preferences
 * [UPDATE] UI Change in preferences
 * [UPDATE] Use JRuby 1.6.4
