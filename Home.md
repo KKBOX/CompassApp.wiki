@@ -9,5 +9,5 @@ Compass.app helps designers compile stylesheets easily without resorting to comm
 Pages:
 
 * [[Use Compass extensions]]
+* [[livereload browser extension]]
 * [[Known Issues]]
-* [[Help]]
