@@ -1,13 +1,3 @@
-## System Requirement
-
-Compass.app has been tested in:
-
-* Windows: Windows 7/Vista/XP
-* Mac OS: 10.5, 10.6 32/64bit
-* Linux: Arch Linux 32/64bit
-
-Compass.app is written in JRuby, so you must install JRE(Java Runtime Environment) first.
-
 ## What version of Sass/Compass do you run?
 
 Compass.app 1.5 runs Sass 3.1.2 + Compass 0.11.3. You can also specify your own gem path if you want.
