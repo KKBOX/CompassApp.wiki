@@ -1,1 +1,1 @@
-Changed to [[FAQ]]
+Moved to [[FAQ]]
