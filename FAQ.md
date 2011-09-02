@@ -26,7 +26,6 @@ Compass.app has included WEBrick, a tiny web server and good for development & t
 
 [livereload](https://github.com/mockko/livereload) applies CSS/JS changes to Safari or Chrome w/o reloading the page (and autoreloads the page when HTML changes). You have to install a [[livereload browser extension]] to use this feature.
 
-
 ## My css/sprite/... seems misbehave after Compass.app 1.5 update
 
-Compass.app 1.5 uses Compass 0.11.3, which updates its cache mechanism. Please run "Clean & Compile" to fix it.
+Compass.app 1.5 uses Compass 0.11.3, which changes its cache mechanism. Please run "Clean & Compile" to fix it.
