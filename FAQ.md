@@ -29,3 +29,7 @@ Compass.app has included WEBrick, a tiny web server and good for development & t
 ## What it livereload?
 
 [livereload](https://github.com/mockko/livereload) applies CSS/JS changes to Safari or Chrome w/o reloading the page (and autoreloads the page when HTML changes). You have to install a [[livereload browser extension]] to use this feature.
+
+## Developer Relationships
+
+If you have contributed to Sass/Compass in any form (maintainer / extension author / send patches), please mail us to get a free copy.
