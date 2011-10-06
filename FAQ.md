@@ -1,3 +1,10 @@
+## How do I get this application?
+
+* If you have contributed to Sass/Compass (maintainer / patches / extension author), please mail us to get a free copy.
+* $7 at http://compass.handlino.com/ . We donate 30% of sales to UMDF.
+* If you *really* don't want to send money via PayPal, You can mail us, and buy us or @chriseppstein a beer someday.
+* Build it yourself.
+
 ## What Sass/Compass version do you support?
 
 Compass.app 1.8 uses Sass 3.1.7 and Compass 0.11.5.
@@ -29,10 +36,3 @@ Compass.app has included WEBrick, a tiny web server and good for development & t
 ## What it livereload?
 
 [livereload](https://github.com/mockko/livereload) applies CSS/JS changes to Safari or Chrome w/o reloading the page (and autoreloads the page when HTML changes). You have to install a [[livereload browser extension]] to use this feature.
-
-## How do I get this application?
-
-* If you have contributed to Sass/Compass (maintainer / patches / extension author), please mail us to get a free copy.
-* $7 at http://compass.handlino.com/
-* If you *really* don't want to send money via PayPal, You can mail us, and buy us or @chriseppstein a beer someday.
-* Build it yourself.
