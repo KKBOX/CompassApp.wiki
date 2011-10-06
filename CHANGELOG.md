@@ -1,5 +1,11 @@
 LATEST:
 
+1.9: 2011-10-6
+
+* [FIXES] Growl 1.3 support #33
+* [FIXES] Better handling config.rb #31
+* [UPDATE] Compass 960 plugin
+
 1.8: 2011-8-27
 
 * [UPDATE] User can choose to use Sass or SCSS in preferences
