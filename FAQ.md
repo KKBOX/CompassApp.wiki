@@ -1,7 +1,7 @@
 ## How do I get this application?
 
 * If you have contributed to Sass/Compass (maintainer / patches / extension author), please mail us to get a free copy.
-* $7 at http://compass.handlino.com/ . We donate 30% of sales to UMDF.
+* $7 at http://compass.handlino.com/ . We donate 30% of sales to UMDF. It will send a email to your PayPal's address. If you have any problem, please contact us @handlino on twitter or naimu@handlino.com
 * If you *really* don't want to send money via PayPal, You can mail us, and buy us or @chriseppstein a beer someday.
 * Build it yourself.
 
