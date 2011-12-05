@@ -1,5 +1,15 @@
 LATEST:
 
+1.10: 2011-12-5
+
+* [FIXES] Compass.app crashes when user choose "create project" then cancel it immediately #44 
+* [UPDATE] minor UI enhancement #40
+* [UPDATE] Use Sass 3.1.11
+* [UPDATE] Use JRuby 1.6.5
+* [UPDATE] Use chunk_png 1.2.5
+* [UPDATE] HTML 5 Boilerplate 2.0 by https://github.com/heygrady/compass-html5-boilerplate (commit 4cc8815)
+* [UPDATE] Add experimental support Compass 0.12.alpha.2
+
 1.9: 2011-10-6
 
 * [FIXES] Growl 1.3 support #33
