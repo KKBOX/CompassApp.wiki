@@ -1,5 +1,8 @@
 LATEST:
 
+* [FIXES] Update em-websocket to make livereload work with Chrome
+* [UPDATE] Use Sass 3.1.12
+
 1.10: 2011-12-5
 
 * [FIXES] Compass.app crashes when user choose "create project" then cancel it immediately #44 
