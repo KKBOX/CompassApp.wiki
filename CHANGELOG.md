@@ -5,7 +5,7 @@ LATEST:
 * [FIXES] Update em-websocket to make livereload work with latest Chrome version
 * [FIXES] Limit port number in preferences #47
 * [UPDATE] Provide a welcome dialog to new user #48
-* [UPDATE] Add experimental vim omnicomplete support
+* [UPDATE] Add experimental vim omnicomplete support. See [[Editor Extensions]]
 * [UPDATE] Use Sass 3.1.12, Compass 0.11.6/0.12.alpha.3, JRuby 1.6.5.1
 
 1.10: 2011-12-5
