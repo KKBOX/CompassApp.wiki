@@ -1,6 +1,6 @@
 Compass.app v1.11 adds experimental autocomplete support for editors, so you can code even faster. 
 
-There is only Vim plugin right now, Contributions are veery welcome.
+There is only Vim plugin right now, Contributions are very welcome.
 
 ## Vim
 
