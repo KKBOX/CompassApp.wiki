@@ -3,6 +3,7 @@ Compass.app helps designers compile stylesheets easily without resorting to comm
 * [[System Requirement]]
 * [[FAQ]]
 * [[CHANGELOG]]
+* [[Editor Extension]]
 
 ----
 
