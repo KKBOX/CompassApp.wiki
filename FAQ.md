@@ -49,7 +49,7 @@ Compass checks "sass" and "stylesheets" folder by default if there is no config.
 4. watch the project folder.
 5. done. Compass.app will create "stylesheets" folder for you, and generate css files into it.
 
-## How to Compass.app on Ubuntu 11.10
+## How to use Compass.app on Ubuntu 11.10
 
 thank @bueltge https://github.com/handlino/CompassApp/issues/43#issuecomment-3302799
 
