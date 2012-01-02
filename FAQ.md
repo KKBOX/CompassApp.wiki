@@ -48,3 +48,14 @@ Compass checks "sass" and "stylesheets" folder by default if there is no config.
 3. create a .scss or .sass file inside the "sass" folder.
 4. watch the project folder.
 5. done. Compass.app will create "stylesheets" folder for you, and generate css files into it.
+
+## How to Compass.app on Ubuntu 11.10
+
+thank @bueltge https://github.com/handlino/CompassApp/issues/43#issuecomment-3302799
+
+* install configuratuin editor: `sudo apt-get install dconf-tools`
+* now start this editor: `dconf-editor`
+* got to: desktop --> unity --> panel
+* remove all entries to `['all']`or create an whitelist with your apps; example: `['JavaEmbeddedFrame', 'Wine', 'Skype', 'hp-systray', 'scp-dbus-service']`
+* restart unity: `unity --replace` and check, if works or restart your client
+
