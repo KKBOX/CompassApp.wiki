@@ -1,5 +1,9 @@
 LATEST:
 
+1.12: 2012-01-30
+
+* [FIXES] "undefined method 'uniq'" bug when you run "clean & compile"
+
 1.11: 2011-12-29
 
 * [FIXES] Update em-websocket to make livereload work with latest Chrome version
