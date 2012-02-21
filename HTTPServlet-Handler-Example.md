@@ -1,4 +1,4 @@
-1. put [this file](https://gist.github.com/428d120e09f54bd5f42b) to `compass_project_path/http_servlet_handler.rb`
+1. put [this file](https://gist.github.com/1873755) to `compass_project_path/http_servlet_handler.rb`
 1. create `something.html.php`, write some php code
 1. open `http://127.0.0.1:24680/something.html` you will see the page
 
