@@ -33,7 +33,7 @@ You can choose "Change Options...", and check the "compressed" option.
 
 Compass.app has included WEBrick, a tiny web server and good for development & testing purpose.
 
-## What it livereload?
+## What is livereload?
 
 [livereload](https://github.com/mockko/livereload) applies CSS/JS changes to Safari or Chrome w/o reloading the page (and autoreloads the page when HTML changes). You have to install a [[livereload browser extension]] to use this feature.
 
