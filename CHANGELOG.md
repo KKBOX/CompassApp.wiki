@@ -1,5 +1,15 @@
 LATEST:
 
+1.13: TBD
+
+* [Add] User can specify file extensions to monitor in liverelod
+* [Add] Support https://github.com/livereload/livereload-js #58. 
+* [UPDATE] Use compass-h5bp
+* [UPDATE] Use Sass 3.1.15, Compass 0.11.7/0.12.rc.1, JRuby 1.6.7, SWT 3.7.2
+* [Fixes] JavaScript Content-Type issue #62. Thanks @kusako
+* [Fixes] crashes issue in v1.12 #57
+* and other minor enhancements
+
 1.12: 2012-01-30
 
 * [FIXES] "undefined method 'uniq'" bug when you run "clean & compile"
