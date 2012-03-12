@@ -33,6 +33,8 @@ Compass.app supports [Growl](http://growl.info/), and you can decide which types
   * [Firefox](https://addons.mozilla.org/zh-TW/firefox/addon/livereload/)
 
 
+## History
+
 ![Preference - History](assets/preference-history.png)
 
 Someone needs to clean up history list for privacy issue, so we made it…
