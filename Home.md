@@ -16,7 +16,7 @@ Compass.app is written in **Java (JRuby)**, so you must install JRE(Java Runtime
 
 ## Download
 
-You can buy Compass.app from [our official site][compassapp]. Once you bought it, We will send an email with download links to your PayPal's email address. You will also get 1.x updates for free.
+You can buy Compass.app from [our official site][compassapp]. Once you bought it, We will send an email with download links to **your PayPal's email address**. You will also get 1.x updates for free.
 
 Compass.app is **GPLv2 licensed** because we love open source so much. The source code is [available on GitHub][compassapp-github]. You can build it your own, or even modify it based on your needs.
 

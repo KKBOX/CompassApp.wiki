@@ -1,21 +1,21 @@
+# FAQ
+
+Previous: [[Sass Mode]]
+
 ## How do I get this application?
 
-* If you have contributed to Sass/Compass (maintainer / patches / extension author), please mail us to get a free copy.
-* $7 at http://compass.handlino.com/ (30% sales to UMDF). We will send you a email with download links. If you have any problem, please contact us @handlino on twitter or naimu@handlino.com
-* If you *really* don't want to send money via PayPal, You can mail us, and buy us or @chriseppstein a beer someday.
+* Buy it from from http://compass.handlino.com/ (30% sales to UMDF). Once you bought it, We will send an email with download links to **your PayPal's email address**. You will also get 1.x updates for free. If you have any problem, please contact us @handlino on twitter or naimu@handlino.com.
+* If you have contributed to Sass/Compass in any form (maintainer/extension author/others), please mail us to get a free copy.
+* If you *really* don't want to send money via PayPal, You can mail us, and buy us or @chriseppstein a beer *someday*.
 * Build it yourself.
-
-## What Sass/Compass version do you support?
-
-Compass.app 1.8 uses Sass 3.1.7 and Compass 0.11.5.
 
 ## Can I use other compass extension?
 
-Yes. Please check [[use Compass extensions]].
+Yes. Please check [[Use Compass Extensions]] section.
 
 ## Can I use my own rubygems?
 
-Yes. You can specify the gem path in preferences. Compass.app will try to load it in JRuby (so native gems may not work correctly).
+Yes. You can specify the gem path in preferences. Compass.app will try to load it in JRuby (so native gems will not work).
 
 ## I do not want compass_app_log.txt. How do I remove it?
 
@@ -33,29 +33,19 @@ You can choose "Change Options...", and check the "compressed" option.
 
 Compass.app has included WEBrick, a tiny web server and good for development & testing purpose.
 
-## What is livereload?
-
-[livereload](https://github.com/mockko/livereload) applies CSS/JS changes to Safari or Chrome w/o reloading the page (and autoreloads the page when HTML changes). You have to install a [[livereload browser extension]] to use this feature.
 
 ## Can I use Compass.app to do "sass watch", and not have to create a compass project?
 
-Yes.
-
-Compass checks "sass" and "stylesheets" folder by default if there is no config.rb. So you can use Compass.app as a "Sass.app" by the following steps:
-
-1. create a project folder.
-2. create a "sass" folder inside it.
-3. create a .scss or .sass file inside the "sass" folder.
-4. watch the project folder.
-5. done. Compass.app will create "stylesheets" folder for you, and generate css files into it.
+Yes. Please check [[Sass Mode]] section.
 
 ## How to use Compass.app on Ubuntu 11.10
 
-thank @bueltge https://github.com/handlino/CompassApp/issues/43#issuecomment-3302799
+Thank @bueltge https://github.com/handlino/CompassApp/issues/43#issuecomment-3302799
 
-* install configuratuin editor: `sudo apt-get install dconf-tools`
-* now start this editor: `dconf-editor`
-* got to: desktop --> unity --> panel
-* remove all entries to `['all']`or create an whitelist with your apps; example: `['JavaEmbeddedFrame', 'Wine', 'Skype', 'hp-systray', 'scp-dbus-service']`
-* restart unity: `unity --replace` and check, if works or restart your client
+* Install configuratuin editor: `sudo apt-get install dconf-tools`.
+* Start this editor: `dconf-editor`.
+* Go to: desktop &rarr; unity &rarr; panel.
+* Remove all entries to `['all']`or create an whitelist with your apps. Ex: `['JavaEmbeddedFrame', 'Wine', 'Skype', 'hp-systray', 'scp-dbus-service']`.
+* Restart unity: `unity --replace` and check if works.
 
+Next: [[Home]]
