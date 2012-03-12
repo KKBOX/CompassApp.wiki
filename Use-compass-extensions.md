@@ -1,10 +1,25 @@
-Compass.app has included blueprint, [960gs](https://github.com/chriseppstein/compass-960-plugin) and [html5-boilerplate](https://github.com/sporkd/compass-html5-boilerplate) extensions by default.
+# Use Compass Extensions
 
-If you want to use other extensions, you can create `~/.compass/extensions` folder, and put extensions inside it. They will be loaded when the app starts.
+Previous: [[Preferences]]
 
-## Step by Step
+We have put some Compass extensions into Compass.app:
 
-Mac:
+* Blueprint (builtin in Compass)
+* Compass (builtin in Compass)
+* 960 Grid Sytem
+* HTML5 Boilerplate
+
+There are two ways to add more 3rd party extensions.
+
+## The Compass way
+
+From Compass 0.11, extensions that are installed into `~/.compass/extensions` will be automatically available to all your compass projects.
+
+If you put extensions inside it, Compass.app will load it when the application starts.
+
+### Step by Step Guide
+
+#### Mac:
 
 * Open "Terminal.app"
 * Create folder:
@@ -18,7 +33,7 @@ Mac:
 * Download extensions on Github, unzip it, and throw it into the folder.
 * Restart Compass.app
 
-Windows:
+#### Windows:
 
 * Open "Command Prompt"
 * Create folder:
@@ -32,7 +47,7 @@ Windows:
 * Download extensions on Github, unzip it, and throw it into the folder.
 * Restart Compass.app
 
-Linux with Gnome :
+#### Linux:
 
 * Open "Terminal"
 * Create folder:
@@ -45,3 +60,11 @@ Linux with Gnome :
 
 * Download extensions on Github, unzip it, and throw it into the folder.
 * Restart Compass.app
+
+## The Rubygems way
+
+**WARNING: It is for advanced users only.**
+
+You can choose "**Compass Version: Custom**" in preferences, and specify your own gem paths. Compass.app will try to load it. Since Compass.app uses JRuby, native gems will not work.
+
+Next: [[Sass Mode]]

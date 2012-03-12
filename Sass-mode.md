@@ -1,6 +1,6 @@
 # Sass Mode
 
-Previous: [[Preferences]]
+Previous: [[Use Compass Extensions]]
 
 If you just want to watch/compile Sass files, you can use Compass.app in **Sass Mode**.
 

@@ -10,7 +10,7 @@ There are some settings in the prefrences.
 
 **Preferred Syntax**: Sass has two kinds of syntaxes: SCSS(.scss) and indented syntax(.sass). Compass.app support both syntaxes, but you can choose which kind of syntax you want when it generates files from templates.
 
-**Compass Version**: Compass.app always use [the latest stable release of Compass](http://compass-style.org/CHANGELOG/) by default. If you want to use other Sass/Compass versions, or use RubyGems to mange Compass extensions manually, you should use "Custom" option. **WARNING: It is for advanced users only.**
+**Compass Version**: Compass.app always use [the latest stable release of Compass](http://compass-style.org/CHANGELOG/) by default. If you want to use other Sass/Compass versions, or use RubyGems to mange Compass extensions manually, you should use "Custom" option. **WARNING: It is for advanced users only.** Please also check [[Use Compass Extensions]] section.
 
 ## Notification
 
@@ -39,4 +39,4 @@ Compass.app supports [Growl](http://growl.info/), and you can decide which types
 
 Someone needs to clean up history list for privacy issue, so we made it…
 
-Next: [[Sass Mode]]
+Next: [[Use Compass Extensions]]
