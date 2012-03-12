@@ -38,3 +38,5 @@ Compass.app supports [Growl](http://growl.info/), and you can decide which types
 ![Preference - History](assets/preference-history.png)
 
 Someone needs to clean up history list for privacy issue, so we made it…
+
+Next: [[Sass Mode]]
