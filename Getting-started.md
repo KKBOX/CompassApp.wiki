@@ -1,5 +1,7 @@
 # Getting Started
 
+Previous: [[Home]]
+
 When you start Compass.app/Compass-app.exe, you will see a little dark gray icon sitting in your menubar/system tray. Compass.app does not take any space in your Dock/taskbar.
 
 *Reminder*: Compass.app is written in Java, so it takes a few seconds to warm up. 
