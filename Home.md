@@ -33,5 +33,5 @@ Next: [[Getting Started]]
 
 ----
 
-* [[CHANGELOG]], [[FAQ]], [[Use Compass extensions]], [[Known Issues]], [[Editor Extension]]
+* [[CHANGELOG]], [[FAQ]], [[Known Issues]], [[Editor Extension]]
 
