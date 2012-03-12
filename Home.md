@@ -35,5 +35,4 @@ Next: [[Getting Started]]
 
 * [[CHANGELOG]], [[FAQ]], [[Use Compass extensions]], [[Known Issues]]
 * [[Editor Extension]]
-* [[livereload browser extension]]
 

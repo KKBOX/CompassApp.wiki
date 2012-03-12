@@ -40,3 +40,6 @@ Now the project folder looks like this:
         - ...
       - .sass-cache/   // The hidden sass cache folder. Do not touch it.
       - config.rb      // Compass setting. Do not remove it.
+
+
+Next: [[Preferences]]
