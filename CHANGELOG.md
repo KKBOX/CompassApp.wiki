@@ -1,6 +1,6 @@
 LATEST:
 
-1.13.x: TBD
+1.13.2: 2012-03-13
 
 * [UPDATE] User can specify file extensions to monitor in liverelod
 * [UPDATE] Support https://github.com/livereload/livereload-js #58. 
