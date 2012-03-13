@@ -1,5 +1,5 @@
-TOC
-----
+TOC:
+
 * [[Home]]
 * [[Getting Started]]
 * [[Preferences]]
