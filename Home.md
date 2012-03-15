@@ -33,5 +33,5 @@ Next: [[Getting Started]]
 
 ----
 
-* [[CHANGELOG]], [[FAQ]], [[Known Issues]], [[Editor Extension]]
+* [[CHANGELOG]], [[Known Issues]], [[Editor Extension]]
 
