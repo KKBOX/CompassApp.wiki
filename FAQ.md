@@ -33,10 +33,17 @@ You can choose "Change Options...", and check the "compressed" option.
 
 Compass.app has included WEBrick, a tiny web server and good for development & testing purpose.
 
-
 ## Can I use Compass.app to do "sass watch", and not have to create a compass project?
 
 Yes. Please check [[Sass Mode]] section.
+
+## Can I use Compass.app to watch multiple projects at the same time?
+
+No.
+
+## Can I use Compass.app to compile Haml, ERB, Markdown, and more?
+
+No. Please check our [Fire.app](https://github.com/handlino/FireApp).
 
 ## How to use Compass.app on Ubuntu 11.10
 
