@@ -1,5 +1,10 @@
 LATEST:
 
+1.14: 2012-03-15
+
+* [UPDATE] Use Compass 0.12.1
+* [FIXES] crashes when custom compass version is selected #69
+
 1.13.2: 2012-03-13
 
 * [UPDATE] User can specify file extensions to monitor in liverelod
