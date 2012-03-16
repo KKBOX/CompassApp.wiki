@@ -24,7 +24,7 @@ Compass.app supports [Growl](http://growl.info/), and you can decide which types
 
 **Enable Web Server**: If you have enabled this option, Compass.app will start a tiny web server (WEBrick) from your project path. You can open `http://localhost:24680` in your browser, and check your design instantly. 
 
-**Enable livereload**: Compass.app 1.2+ has builtin livereload support, so you can stop refreshing your browser manually. You have to install browser extensions to make it works. If you have enabled both web server and livereload, you can even use [livereload-js](https://github.com/livereload/livereload-js) feature. BTW, you should definitely check [LiveReload 2](http://livereload.com/).
+**Enable livereload**: Compass.app 1.2+ has builtin livereload support, so you can stop refreshing your browser manually. You have to install browser extensions to make it works. If you have enabled both web server and livereload, you can even use [livereload-js](https://github.com/livereload/livereload-js) feature (Thank you @livereload for the MIT License). BTW, you should definitely check [LiveReload 2](http://livereload.com/).
 
 * [Browser extensions from LiveReload](http://help.livereload.com/kb/general-use/browser-extensions)
 * Older version:
@@ -32,6 +32,14 @@ Compass.app supports [Growl](http://growl.info/), and you can decide which types
   * [Chrome](https://chrome.google.com/extensions/detail/jnihajbhpnppcggbcgedagnkighmdlei)
   * [Firefox](https://addons.mozilla.org/zh-TW/firefox/addon/livereload/)
 
+If you do not want to install browser extensions, you can use livereload-js by pasting this code into your HTML:
+
+    <script>document.write('<script src="http://'
+    + (location.host || 'localhost').split(':')[0]
+    + ':35729/livereload.js?snipver=1"></'
+    + 'script>')</script>
+
+Then livereload will work for you automatically.
 
 ## History
 
