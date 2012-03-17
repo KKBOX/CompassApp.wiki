@@ -2,50 +2,50 @@
 
 Previous: [[Sass Mode]]
 
-## How do I get this application?
+### How do I get this application?
 
 * Buy it from from http://compass.handlino.com/ (30% sales to UMDF). Once you bought it, We will send an email with download links to **your PayPal's email address**. You will also get 1.x updates for free. If you have any problem, please contact us @handlino on twitter or naimu@handlino.com.
 * If you have contributed to Sass/Compass in any form (maintainer/extension author/others), please mail us to get a free copy.
 * If you *really* don't want to send money via PayPal, You can mail us, and buy us or @chriseppstein a beer *someday*.
 * Build it yourself.
 
-## Can I use other compass extension?
+### Can I use other compass extension?
 
 Yes. Please check [[Use Compass Extensions]] section.
 
-## Can I use my own rubygems?
+### Can I use my own rubygems?
 
 Yes. You can specify the gem path in preferences. Compass.app will try to load it in JRuby (so native gems will not work).
 
-## I do not want compass_app_log.txt. How do I remove it?
+### I do not want compass_app_log.txt. How do I remove it?
 
 You can uncheck "Log File" option in Preference > Notification.
 
-## How do I remove the line comment in CSS?
+### How do I remove the line comment in CSS?
 
 You can choose "Change Options...", and uncheck the "Line Comment" option.
 
-## How do I generate compressed CSS?
+### How do I generate compressed CSS?
 
 You can choose "Change Options...", and check the "compressed" option.
 
-## You have a built-in web server. What web server do you use?
+### You have a built-in web server. What web server do you use?
 
 Compass.app has included WEBrick, a tiny web server and good for development & testing purpose.
 
-## Can I use Compass.app to do "sass watch", and not have to create a compass project?
+### Can I use Compass.app to do "sass watch", and not have to create a compass project?
 
 Yes. Please check [[Sass Mode]] section.
 
-## Can I use Compass.app to watch multiple projects at the same time?
+### Can I use Compass.app to watch multiple projects at the same time?
 
 No.
 
-## Can I use Compass.app to compile Haml, ERB, Markdown, and more?
+### Can I use Compass.app to compile Haml, ERB, Markdown, and more?
 
 No. Please check our [Fire.app](https://github.com/handlino/FireApp).
 
-## How to use Compass.app on Ubuntu 11.10
+### How to use Compass.app on Ubuntu 11.10
 
 Thank @bueltge https://github.com/handlino/CompassApp/issues/43#issuecomment-3302799
 
