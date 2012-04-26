@@ -1,5 +1,13 @@
 LATEST:
 
+1.15: 2012-04-26
+
+* [ADD] "Open Project Folder" menu item
+* [ADD] bootstrap-sass compass extension
+* [UPDATE] Use Sass 3.1.16
+* [FIXES] compass-h5bp js issue #70
+* and some minor issues
+
 1.14: 2012-03-15
 
 * [UPDATE] Use Compass 0.12.1
