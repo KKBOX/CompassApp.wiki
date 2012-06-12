@@ -62,4 +62,5 @@ Pretty much the opposite of how you make it work in 11.10
 * Whitelist all applications with by running the following command in a terminal: `gsettings set com.canonical.Unity.Panel systray-whitelist "['all']"`
 * Double check that it applied correctly, `gsettings get com.canonical.Unity.Panel systray-whitelist` should spit out `['all']`
 * Restart unity by pressing `Alt` + `F2` and entering: `unity --replace` If you run this from a normal terminal Unity will break when you close that terminal forcing a restart.
+
 Next: [[Home]]
