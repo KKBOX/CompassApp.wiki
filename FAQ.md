@@ -53,6 +53,13 @@ Thank @bueltge https://github.com/handlino/CompassApp/issues/43#issuecomment-330
 * Start this editor: `dconf-editor`.
 * Go to: desktop &rarr; unity &rarr; panel.
 * Remove all entries to `['all']`or create an whitelist with your apps. Ex: `['JavaEmbeddedFrame', 'Wine', 'Skype', 'hp-systray', 'scp-dbus-service']`.
-* Restart unity: `unity --replace` and check if works.
+* Restart unity by pressing `Alt` + `F2` and entering: `unity --replace` If you run this from a normal terminal Unity will break when you close that terminal forcing a restart.
 
+### How to use Compass.app on Ubuntu 12.04
+Pretty much the opposite of how you make it work in 11.10
+
+* Install configuration editor `gsettings` with: `sudo apt-get install dconf-tools`
+* Whitelist all applications with by running the following command in a terminal: `gsettings set com.canonical.Unity.Panel systray-whitelist "['all']"`
+* Double check that it applied correctly, `gsettings get com.canonical.Unity.Panel systray-whitelist` should spit out `['all']`
+* Restart unity by pressing `Alt` + `F2` and entering: `unity --replace` If you run this from a normal terminal Unity will break when you close that terminal forcing a restart.
 Next: [[Home]]
