@@ -1,5 +1,10 @@
 ### LATEST:
 
+### 1.16: 2012-06-25
+
+* [UPDATE] Use Sass 3.1.19, Compass 0.12.2
+* [UPDATE] bootstrap-sass compass extension
+
 ### 1.15: 2012-04-26
 
 * [ADD] "Open Project Folder" menu item
