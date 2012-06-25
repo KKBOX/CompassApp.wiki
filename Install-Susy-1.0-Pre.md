@@ -37,6 +37,8 @@ open ~/.compass/extensions
 2. Unzip it and rename the folder to "susy". **IMPORTANT**
 3. Move "susy" folder to `~/.compass/extensions`.
 
-![Folder](assets/install-susy-pre.png)
+![Screenshot: .compass/extensions folder](assets/install-susy-pre-folder.png)
 
 Done. Please restart Compass.app.
+
+![Screenshot: Compass.app](assets/install-susy-pre-compassapp.png)
