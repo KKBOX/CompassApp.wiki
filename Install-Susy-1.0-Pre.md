@@ -32,7 +32,7 @@ open ~/.compass/extensions
 ### Download latest Susy pre
 
 1. Choose "Download as zip" in the [download page](https://github.com/ericam/susy/downloads) on GitHub.
-2. Unzip it and rename the folder to "susy".
+2. Unzip it and rename the folder to "susy". **IMPORTANT**
 3. Move "susy" folder to `~/.compass/extensions`.
 
 ![Folder](assets/install-susy-pre.png)
