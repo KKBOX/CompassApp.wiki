@@ -39,6 +39,16 @@ open ~/.compass/extensions
 
 ![Screenshot: .compass/extensions folder](assets/install-susy-pre-folder.png)
 
+### Setup custom gem path in Compass.app
+
+If you do not know where your gem path is, you can execute this command:
+
+```
+gem env path
+```
+
+Paste the result in Compass.app's preference.
+
 Done. Please restart Compass.app.
 
 ![Screenshot: Compass.app](assets/install-susy-pre-compassapp.png)
