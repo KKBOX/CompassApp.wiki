@@ -4,6 +4,8 @@
 
 * [UPDATE] Use Sass 3.1.19, Compass 0.12.2
 * [UPDATE] bootstrap-sass compass extension
+* [FIXES] #79
+* [FIXES] project_path option #80
 
 ### 1.15: 2012-04-26
 
