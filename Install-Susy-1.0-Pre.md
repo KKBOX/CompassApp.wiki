@@ -18,6 +18,8 @@ gem install sass -v 3.2.0.alpha.244 --pre --no-rdoc --no-ri
 gem install compass --pre --no-rdoc --no-ri
 ```
 
+Please do not use gem command to install Susy.
+
 ### Create Compass extension folder
 
 From Compass 0.11, extensions that are installed into `~/.compass/extensions`
@@ -32,7 +34,9 @@ open ~/.compass/extensions
 ### Download latest Susy pre
 
 1. Choose "Download as zip" in the [download page](https://github.com/ericam/susy/downloads) on GitHub.
-2. Unzip it and rename the folder to "susy".
+2. Unzip it and rename the folder to "susy". **IMPORTANT**
 3. Move "susy" folder to `~/.compass/extensions`.
 
 ![Folder](assets/install-susy-pre.png)
+
+Done. Please restart Compass.app.
