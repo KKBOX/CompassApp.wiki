@@ -1,6 +1,6 @@
-LATEST:
+### LATEST:
 
-1.15: 2012-04-26
+### 1.15: 2012-04-26
 
 * [ADD] "Open Project Folder" menu item
 * [ADD] bootstrap-sass compass extension
@@ -8,12 +8,12 @@ LATEST:
 * [FIXES] compass-h5bp js issue #70
 * and some minor issues
 
-1.14: 2012-03-15
+### 1.14: 2012-03-15
 
 * [UPDATE] Use Compass 0.12.1
 * [FIXES] crashes when custom compass version is selected #69
 
-1.13.2: 2012-03-13
+### 1.13.2: 2012-03-13
 
 * [UPDATE] User can specify file extensions to monitor in liverelod
 * [UPDATE] Support https://github.com/livereload/livereload-js #58. 
@@ -24,11 +24,11 @@ LATEST:
 * [Fixes] crashes issue in v1.12 #57
 * and other minor enhancements
 
-1.12: 2012-01-30
+### 1.12: 2012-01-30
 
 * [FIXES] "undefined method 'uniq'" bug when you run "clean & compile"
 
-1.11: 2011-12-29
+### 1.11: 2011-12-29
 
 * [FIXES] Update em-websocket to make livereload work with latest Chrome version
 * [FIXES] Limit port number in preferences #47
@@ -36,7 +36,7 @@ LATEST:
 * [UPDATE] Add experimental Vim omni complete support. See [[Editor Extension]]
 * [UPDATE] Use Sass 3.1.12, Compass 0.11.6/0.12.alpha.3, JRuby 1.6.5.1
 
-1.10: 2011-12-5
+### 1.10: 2011-12-5
 
 * [FIXES] Compass.app crashes when user choose "create project" then cancel it immediately #44 
 * [UPDATE] minor UI enhancement #40
@@ -46,13 +46,13 @@ LATEST:
 * [UPDATE] HTML 5 Boilerplate 2.0 by https://github.com/heygrady/compass-html5-boilerplate (commit 4cc8815)
 * [UPDATE] Add experimental support Compass 0.12.alpha.2
 
-1.9: 2011-10-6
+### 1.9: 2011-10-6
 
 * [FIXES] Growl 1.3 support #33
 * [FIXES] Better handling config.rb #31
 * [UPDATE] Compass 960 plugin
 
-1.8: 2011-8-27
+### 1.8: 2011-8-27
 
 * [UPDATE] User can choose to use Sass or SCSS in preferences
 * [UPDATE] UI Change in preferences
@@ -60,11 +60,11 @@ LATEST:
 * [UPDATE] Use Sass 3.1.7
 * [FIXES] Update em-websocket to make livereload work with new WebSocket protocol
 
-1.7: 2011-7-22
+### 1.7: 2011-7-22
 
 * [UPDATE] OS X Lion Support
 
-1.6: 2011-7-11
+### 1.6: 2011-7-11
 
 * [UPDATE] Use JRuby 1.6.3
 * [UPDATE] Use Sass 3.1.4
@@ -73,7 +73,7 @@ LATEST:
 * [FIXES] User can install compass in path contains whitespace like "Program Files" now #23
 * [FIXES] fixes require issue #25
 
-1.5: 2011-06-16
+### 1.5: 2011-06-16
 
 * [UPDATE] User can set Sass output style, line comment, and debug_info options in GUI #4, #10
 * [UPDATE] User can clean history items in preferences
@@ -82,13 +82,13 @@ LATEST:
 * [UPDATE] Use JRuby 1.6.2
 * [UPDATE] Use Compass 0.11.3
 
-1.4: 2011-06-03
+### 1.4: 2011-06-03
 
 * [UPDATE] Use compass-html5-boilerplate v1.0.0 in Compass 0.11 environment
 * [FIXES] Support Mac OS X 10.5
 * [FIXES] Support Windows 64bit version
 
-1.3: 2011-05-03
+### 1.3: 2011-05-03
 
 * [UPDATE] Use JRuby 1.6.1
 * [UPDATE] Use Sass 3.11.1 and Compass 0.11.1
@@ -98,7 +98,7 @@ LATEST:
 * [FIXES] Use event-machine gem in user's specific gem path instead of our own java version
 * [FIXES] Ensure rb-fsevent process stop correctly in Mac OS X
 
-1.2: 2011-04-11
+### 1.2: 2011-04-11
 
 * [UPDATE] Use JRuby 1.6.0 (faster)
 * [UPDATE] Use native FSEvent (faster and less CPU usage) in Snow Leopard
@@ -107,7 +107,7 @@ LATEST:
 * [UPDATE] Added WEBrick support
 * [UPDATE] Added livereload support
 
-1.1: 2011-01-13
+### 1.1: 2011-01-13
 
 * [FIXES] Crashes when the required library is not available #2
 * [UPDATE] User can specify his own gem path in preference #3
@@ -115,6 +115,6 @@ LATEST:
 * [UPDATE] Better tray icons by [[evenwu|https://github.com/evenwu]]
 * [UPDATE] Use orange tray icon when app is watching
 
-1.0: 2010-12-30
+### 1.0: 2010-12-30
 
 first release.
