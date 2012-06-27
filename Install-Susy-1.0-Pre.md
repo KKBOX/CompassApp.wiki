@@ -52,3 +52,11 @@ Paste the result in Compass.app's preference.
 Done. Please restart Compass.app.
 
 ![Screenshot: Compass.app](assets/install-susy-pre-compassapp.png)
+
+### I want to use 960/h5bp/bootstrap
+
+Please execute this command: (You have to install all of them because of current implementation)
+
+```
+gem install compass-960-plugin compass-h5bp html5-boilerplate bootstrap-sass
+```
