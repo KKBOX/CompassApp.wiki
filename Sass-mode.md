@@ -17,6 +17,6 @@ Then watch this folder. Done.
 
     Nothing to compile. If you're trying to start a new project, you have left off the directory argument.
 
-You can not change the name of "sass/" and "stysheets/".
+You can not change the name of "sass/" and "stylesheets/".
 
 Next: [[FAQ]]
