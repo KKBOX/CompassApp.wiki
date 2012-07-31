@@ -17,9 +17,9 @@ open ~/.compass/extensions
 
 ### 3. Download latest Susy pre
 
-1. Choose "Download as zip" in the [download page](https://github.com/ericam/susy/downloads) on GitHub.
-2. Unzip it and rename the folder to "susy". **IMPORTANT**
-3. Move "susy" folder to `~/.compass/extensions`.
+1. Choose "Download as zip" in the download page ([Susy](https://github.com/ericam/susy/downloads) or [Foundation](https://github.com/zurb/foundation/downloads)) on GitHub.
+2. Unzip it and rename the folder to "susy" or "zurb-foundation". **IMPORTANT**
+3. Move the folder to `~/.compass/extensions`.
 
 ![Screenshot: .compass/extensions folder](assets/install-susy-pre-folder.png)
 
