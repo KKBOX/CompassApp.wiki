@@ -1,5 +1,11 @@
 ### LATEST:
 
+### 1.17: 2012-07-31
+
+* [ADD] Built-in Sass/Compass prerelease version (Sass 3.2 + Compass 0.13) support
+* [ADD] User can choose "Open in 32bit mode" in OS X
+* [UPDATE] Use Sass 3.1.20
+
 ### 1.16: 2012-06-25
 
 * [UPDATE] Use Sass 3.1.19, Compass 0.12.2
