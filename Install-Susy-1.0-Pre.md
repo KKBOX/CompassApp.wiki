@@ -1,10 +1,10 @@
 Compass.app v1.17 has built-in Sass/Compass prerelease version support.
 
-### Choose "Beta" Compass version in preference panel
+### 1. Choose "Beta" Compass version in preference panel
 
 ![Preference - Compass](assets/preference-compass.png)
 
-### Create Compass extension folder
+### 2. Create Compass extension folder
 
 From Compass 0.11, extensions that are installed into `~/.compass/extensions`
 will be automatically available to all your compass projects. Please
@@ -15,7 +15,7 @@ mkdir -p ~/.compass/extensions
 open ~/.compass/extensions
 ```
 
-### Download latest Susy pre
+### 3. Download latest Susy pre
 
 1. Choose "Download as zip" in the [download page](https://github.com/ericam/susy/downloads) on GitHub.
 2. Unzip it and rename the folder to "susy". **IMPORTANT**
