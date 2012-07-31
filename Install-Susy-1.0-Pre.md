@@ -23,6 +23,8 @@ open ~/.compass/extensions
 
 ![Screenshot: .compass/extensions folder](assets/install-susy-pre-folder.png)
 
+----
+
 Done. Please restart Compass.app.
 
 ![Screenshot: Compass.app](assets/install-susy-pre-compassapp.png)
