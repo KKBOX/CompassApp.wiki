@@ -1,24 +1,8 @@
-This is a step-by-step guide to install Susy 1.0 pre in Compass.app.
+Compass.app v1.17 has built-in Sass/Compass prerelease version support.
 
-### Remove old gems
+### Choose "Beta" Compass version in preference panel
 
-If you have installed sass/compass/susy gems, please remove them first.
-
-```
-gem uninstall sass compass susy
-```
-
-### Install Sass 3.2.0.alpha.244 and Compass 0.13 pre
-
-We have to install Sass 3.2.0.alpha.244 because Sass 3.2.0.alpha.247
-does not work well with Susy 1.0 pre.
-
-```
-gem install sass -v 3.2.0.alpha.244 --pre --no-rdoc --no-ri
-gem install compass --pre --no-rdoc --no-ri
-```
-
-Please do not use gem command to install Susy.
+![Preference - Compass](assets/preference-compass.png)
 
 ### Create Compass extension folder
 
@@ -39,24 +23,6 @@ open ~/.compass/extensions
 
 ![Screenshot: .compass/extensions folder](assets/install-susy-pre-folder.png)
 
-### Setup custom gem path in Compass.app
-
-If you do not know where your gem path is, you can execute this command:
-
-```
-gem env path
-```
-
-Paste the result in Compass.app's preference.
-
 Done. Please restart Compass.app.
 
 ![Screenshot: Compass.app](assets/install-susy-pre-compassapp.png)
-
-### I want to use 960/h5bp/bootstrap
-
-Please execute this command: (You have to install all of them because of current implementation)
-
-```
-gem install compass-960-plugin compass-h5bp html5-boilerplate bootstrap-sass
-```
