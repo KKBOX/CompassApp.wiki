@@ -38,11 +38,11 @@ If you put extensions inside it, Compass.app will load it when the application s
 * Open "Command Prompt"
 * Create folder:
 
-    `mkdir "%HOMEPATH%\.compass\extensions"`
+    `mkdir "%HOMEDRIVE%%HOMEPATH%\.compass\extensions"`
 
 * Open the folder in Explorer:
 
-    `c:\WINDOWS\explorer.exe "%HOMEPATH%\.compass\extensions"`
+    `c:\WINDOWS\explorer.exe "%HOMEDRIVE%%HOMEPATH%\.compass\extensions"`
 
 * Download extensions on Github, unzip it, and throw it into the folder.
 * Restart Compass.app
