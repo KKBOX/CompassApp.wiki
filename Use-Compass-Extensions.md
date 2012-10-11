@@ -69,4 +69,15 @@ If you put extensions inside it, Compass.app will load it when the application s
 
 You can choose "**Compass Version: Custom**" in preferences, and specify your own gem paths. Compass.app will try to load it. Since Compass.app uses JRuby, native gems will not work.
 
+----
+
+## Example: Install compass-rgbapng plugin
+
+1. Download https://github.com/aaronrussell/compass-rgbapng/downloads
+2. Unzip to ~/.compass/extensions, and IMPORTANT rename it to "compass-rgbapng".
+3. Restart Fire.app
+4. Add require "rgbapng" in the project's config.rb
+5. Add @import "rgbapng"; in your SCSS file.
+
+
 Next: [[Sass Mode]]
