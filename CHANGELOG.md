@@ -1,8 +1,8 @@
 ### LATEST:
 
-### 1.19
+### 1.19: 2012-10-12
 
-* [FIX] notifications steal focus (windows only)
+* [FIX] Notifications steal focus (windows only)
 * [UPDATE] Use bootstrap-sass 2.1.0.1, Susy 1.0.1, Zurb Foundation 3.1.1
 * [ADD] "Open Extensions Folder" menu item, so you do not have to use command line to add 3rd party extensions
 
