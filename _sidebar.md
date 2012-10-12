@@ -8,3 +8,4 @@
   - [[Install Singularity Extension]]
 - [[Sass Mode]]
 - [[FAQ]]
+- [[CHANGELOG]]

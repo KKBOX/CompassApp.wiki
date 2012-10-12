@@ -35,4 +35,4 @@ Next: [[Getting Started]]
 
 ----
 
-* [[CHANGELOG]], [[Known Issues]], [[Editor Extension]]
+* [[Known Issues]], [[Editor Extension]]
