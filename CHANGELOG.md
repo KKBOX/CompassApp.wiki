@@ -1,5 +1,14 @@
 ### LATEST:
 
+### 1.20 2012-11-20
+
+* [UPDATE] Use Sass 3.2.3
+* [UPDATE] Use bootstrap-sass 2.2.1
+* [UPDATE] Use Zurb Foundation 3.2.3
+* [UPDATE] Use Susy 1.0.4
+* [UPDATE] Use JRuby 1.7
+* [ADD] Retina menubar icon in OS X
+
 ### 1.19: 2012-10-12
 
 * [FIX] Notifications steal focus (windows only)
