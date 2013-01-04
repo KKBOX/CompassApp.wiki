@@ -45,6 +45,12 @@ No.
 
 No. Please check our [Fire.app](https://github.com/handlino/FireApp).
 
+### How to use Compass.app to watch/compile a project on the network folders on Windows?
+
+The short answer: Please map the folder to a network drive, like Z://projectFolder, and watch the folder in Compass.app.
+
+The long answer: Compass.app is powered by JRuby, which makes Ruby/Sass/Compass works better and easier on Windows. But Compass.app can not watch a network folder (aka. UNC path) directly due to a JRuby bug. But if you map the folder to a network drive, it will behave just like a local folder magically.
+
 ### How to use Compass.app on Ubuntu 11.10
 
 Thank @bueltge https://github.com/handlino/CompassApp/issues/43#issuecomment-3302799
@@ -62,9 +68,5 @@ Pretty much the opposite of how you make it work in 11.10
 * Whitelist all applications with by running the following command in a terminal: `gsettings set com.canonical.Unity.Panel systray-whitelist "['all']"`
 * Double check that it applied correctly, `gsettings get com.canonical.Unity.Panel systray-whitelist` should spit out `['all']`
 * Restart unity by pressing `Alt` + `F2` and entering: `unity --replace` If you run this from a normal terminal Unity will break when you close that terminal forcing a restart.
-
-### How to use Susy 1.0 pre with Compass.app?
-
-It can be done, but really complicated at this moment. Please check [[install Susy 1.0 pre]] if you really want to use it.
 
 Next: [[Home]]
