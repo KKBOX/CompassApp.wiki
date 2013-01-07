@@ -1,5 +1,13 @@
 ### LATEST:
 
+### 1.21 2013-01-07
+
+* [FIX] Downgrade to JRuby 1.6.8 and solve lots of unicode file path issues
+* [FIX] Kill fsevent process after stop watching project
+* [FIX] Ensure to close log file handler after "stop watching" to fix Windows issue.
+* [UPDATE] Use Sass 3.2.4
+* [UPDATE] Use bootstrap-sass 2.2.2.0
+
 ### 1.20 2012-11-20
 
 * [UPDATE] Use Sass 3.2.3
