@@ -2,7 +2,7 @@
 
 ### 1.21 2013-01-07
 
-* [FIX] Downgrade to JRuby 1.6.8 and solve lots of unicode file path issues
+* [FIX] Downgrade to JRuby 1.6.8 and solve lots of unicode file path issues. Also fix #120
 * [FIX] Kill fsevent process after stop watching project
 * [FIX] Ensure to close log file handler after "stop watching" to fix Windows issue.
 * [UPDATE] Use Sass 3.2.4
