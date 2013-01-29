@@ -11,6 +11,5 @@
 - [[CHANGELOG]]
 
 ## Quick start guide
-
 - [[Getting Started With Compass.app]]
 - [[Compass.appの使い方]]
