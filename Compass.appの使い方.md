@@ -61,7 +61,8 @@ Compass.app アイコンをクリックして "Preferences" を選びますと�
 Sass には SCSS (.scss) と Sass (indented syntax, .sass) という2種類のシンタックスがあります。 Compass.app で両方も使えます。ここで選ぶのはプロジェクト作成する時、テンプレートのシンタックスです。
 
 * Compass Version:   
-Compass.app の初期値は [ Compass の最新安定版バージョン](http://compass-style.org/CHANGELOG/) を使用しています。もし他の Sass / Compass ヴァージョンが使いたいおよび RubyGems でパッケージ管理したい場合はら、 "Custom" を選んでください。**注意！上級ユーザーのみにお勧めしています！**
+Compass.app の初期値は [ Compass の最新安定版バージョン](http://compass-style.org/CHANGELOG/) を使用しています。もし他の Sass / Compass ヴァージョンが使いたいおよび RubyGems でパッケージ管理したい場合はら、 "Custom" を選んでください。
+**注意！上級ユーザーのみにお勧めしています！**
 
 ### Notification
 
