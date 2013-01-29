@@ -20,7 +20,7 @@ You will get a folder containing all the Compass.app files. You can put this fol
   
 ![Linux](http://compass.handlino.com/doc/linux.jpg)
 
-** NOTE: Compass.app is written in Java, so it will take a few seconds to start.**
+**NOTE: Compass.app is written in Java, so it will take a few seconds to start.**
 
 
 ## Creating Compass Projects
@@ -124,7 +124,7 @@ By default, if you use a Compass helper related to [image-url()](http://compass-
 
     relative_assets = true
 
-** Be sure to stop watching and watch the project again after modifying "config.rb". **
+**Be sure to stop watching and watch the project again after modifying "config.rb".**
 
 If you want to use your current settings with another project, copy `config.rb` to the other project's folder.
 
@@ -136,7 +136,7 @@ If you want to use Compass.app to edit css in an existing project that was not c
 
 then you can watch the project folder.
 
-** NOTE: If you just want to use default settings to compile Sass files, you can use Compass.app in [Sass Mode](https://github.com/handlino/CompassApp/wiki/Sass-mode) without copying config.rb. **
+**NOTE: If you just want to use default settings to compile Sass files, you can use Compass.app in [Sass Mode](https://github.com/handlino/CompassApp/wiki/Sass-mode) without copying config.rb.**
 
 It is best to rewrite your original CSS files, however, because SCSS is a superset of CSS3's syntax, you may simply rename your original css files with the filename extension `.scss` or use `@import` in your SCSS files.
 
