@@ -2,7 +2,7 @@
 
 Compass.app は Sass と Compass が使いたいけど、コマンドラインを操作するのに抵抗を感じているという方のために作ったGUIツールです。 Windows / Mac OS / Linux 全てに対応しています。 インストールも必要ない、シンプルなツールです。
 
-[Compass.app のオフィシャルサイト](http://compass.handlino.com/)で購入できます。購入した後にはダウンロードリンクを含むメールが届きます。 OS に対応したのをダウンロードして、ZIP ファイルを解凍してください。
+[Compass.app のオフィシャルサイト](http://compass.handlino.com/)で購入できます。購入した後にはダウンロードリンクを含むメールが届きます。 お持ちの OS に対応したものをダウンロードして、ZIP ファイルを解凍してください。
 
 
 ### Windows
