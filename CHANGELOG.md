@@ -1,5 +1,9 @@
 ### LATEST:
 
+### 1.23 2013-02-27
+
+* [FIX] a bug introduced in Compass.app v1.22: When you use livereload and "notification type: other change" preference together, it will fail.
+
 ### 1.22 2013-02-27
 
 * [UPDATE] Use Sass 3.2.6, Compass 0.13.alpha.2, chunky_png 1.2.7
