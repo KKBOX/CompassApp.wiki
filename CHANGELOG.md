@@ -1,6 +1,6 @@
 ### LATEST:
 
-### 1.21 2013-02-27
+### 1.22 2013-02-27
 
 * [UPDATE] Use Sass 3.2.6, Compass 0.13.alpha.2, chunky_png 1.2.7
 * [UPDATE] Use bootstrap-sass 2.3.0, zurb-foundation 3.2.5, susy 1.0.5
