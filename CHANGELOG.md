@@ -1,5 +1,14 @@
 ### LATEST:
 
+### 1.21 2013-02-27
+
+* [UPDATE] Use Sass 3.2.6, Compass 0.13.alpha.2, chunky_png 1.2.7
+* [UPDATE] Use bootstrap-sass 2.3.0, zurb-foundation 3.2.5, susy 1.0.5 [#101] (https://github.com/handlino/FireApp/issues/101)
+* [UPDATE] Libraries: sassy-math 1.5, modular-scale 1.0.6, eventmachine 1.0.0, 
+* [UPDATE] Use Listen instead of FSSM to monitor file changes
+* [ADD] You can run `jruby src/main.rb` to test Fire.app now. Previously you need to compile jar file first.
+* [ADD] Progress dialog when Compass.app starts
+
 ### 1.21 2013-01-07
 
 * [FIX] Downgrade to JRuby 1.6.8 and solve lots of unicode file path issues. Also fix #120
