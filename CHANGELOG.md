@@ -1,5 +1,13 @@
 ### LATEST:
 
+### 1.24 2013-03-18
+
+* [FIX] watching related issue
+* [FIX] log file #142
+* [UPDATE] Use Sass 3.2.7
+* [UPDATE] Use eventmachine 1.0.1, em-websocket 0.5
+* [UPDATE] Use bootstrap-sass 2.3.1, zurb-foundation 4.0.8
+
 ### 1.23 2013-02-27
 
 * [FIX] a bug introduced in Compass.app v1.22: When you use livereload and "notification type: other change" preference together, it will fail.
