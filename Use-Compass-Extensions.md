@@ -75,7 +75,7 @@ You can choose "**Compass Version: Custom**" in preferences, and specify your ow
 
 1. Download https://github.com/aaronrussell/compass-rgbapng/downloads
 2. Unzip to ~/.compass/extensions, and **IMPORTANT** rename it to "compass-rgbapng".
-3. Restart Fire.app
+3. Restart Compass.app
 4. Add require "rgbapng" in the project's config.rb
 5. Add @import "rgbapng"; in your SCSS file.
 
