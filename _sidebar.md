@@ -1,4 +1,5 @@
 # Compass.app
+- [[Getting Started With Compass.app]] (Quick start guide)
 
 - [[Home]]
 - [[Getting Started]]
@@ -10,7 +11,12 @@
 - [[FAQ]]
 - [[CHANGELOG]]
 
-## Quick start guide
-- [[Getting Started With Compass.app]]
-- [[Compass.appの使い方]] (日本語)
-- [[Compass.app-使用說明]] (正體中文)
+----
+
+## 中文文件 (Chinese version)
+- [[Compass.app-使用說明]]
+
+----
+## 日本語ドキュメント (Japanese version)
+
+- [[Compass.appの使い方]]
