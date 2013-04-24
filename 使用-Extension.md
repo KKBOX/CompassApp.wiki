@@ -38,6 +38,6 @@ Compass.app 中內建了一些可供選用的 extension：
 
 ## 使用 Ruby gem
 
-** 注意！不建議初學者使用！ **
+**注意！不建議初學者使用！**
 
 點擊 Compass.app 的 icon ，點擊 "Preference" 中的 "Compass" 項目，並在 "Compass version" 項目選擇 "Custom" 並指定欲使用的 gem path ， Compass.app 將試著讀取它。由於 Compass.app 使用的是 JRuby 故 native gem 並不會正常作用。
