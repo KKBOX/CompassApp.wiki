@@ -24,3 +24,4 @@
 ## 日本語ドキュメント (Japanese version)
 
 - [[Compass.appの使い方]]
+- [[Extension のインストール]]
