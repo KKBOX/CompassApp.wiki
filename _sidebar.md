@@ -1,6 +1,6 @@
 # Compass.app
 - [[Getting Started With Compass.app]] (Quick start guide)
-
+----
 - [[Home]]
 - [[Getting Started]]
 - [[Preferences]]
