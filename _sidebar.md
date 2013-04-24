@@ -18,6 +18,7 @@
 
 ## 中文文件 (Chinese version)
 - [[Compass.app-使用說明]]
+- [[使用-Extension]]
 
 ----
 ## 日本語ドキュメント (Japanese version)
