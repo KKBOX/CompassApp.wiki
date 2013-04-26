@@ -2,8 +2,8 @@
 
 Compass.app 中內建了一些可供選用的 extension：
 
-* Blueprint (built-in in Compass)
-* Compass (built-in in Compass)
+* Blueprint (built-in to Compass)
+* Compass (built-in to Compass)
 * 960 Grid Sytem
 * HTML5 Boilerplate
 * Bootstrap
