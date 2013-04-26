@@ -47,4 +47,4 @@ Then livereload will work for you automatically.
 
 Someone needs to clean up history list for privacy issue, so we made it…
 
-Next: [[Use Compass Extensions]]
+Next: [[Using Compass Extensions]]

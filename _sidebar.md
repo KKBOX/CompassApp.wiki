@@ -7,7 +7,7 @@
 - [[Home]]
 - [[Getting Started]]
 - [[Preferences]]
-- [[Use Compass Extensions]]
+- [[Using Compass Extensions]]
   - [[Install Susy or Zurb Foundation]]
   - [[Install Singularity Extension]]
 - [[Sass Mode]]
