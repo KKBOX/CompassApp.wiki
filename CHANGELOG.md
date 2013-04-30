@@ -1,5 +1,14 @@
 ### LATEST:
 
+### 1.25 2013-04-30
+
+* [UPDATE] Support new LiveReload protocol (v7) #74
+* [UPDATE] Use Sass 3.2.8
+* [UPDATE] Use Compass 0.13.alpha.4
+* [UPDATE] Use chunyk_png 1.2.8
+* [UPDATE] Use bootstrap-sass 2.3.1.1, zurb-foundation 4.1.5
+* [FIX] support Application Indicator (aka. system tray) on Ubuntu 13.04+ #119, #169
+
 ### 1.24 2013-03-18
 
 * [FIX] watching related issue
