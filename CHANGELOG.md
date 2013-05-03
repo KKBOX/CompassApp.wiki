@@ -2,7 +2,7 @@
 
 ### 1.26 2013-05-03
 
-* [FIX] sprite_load_path #174
+* [FIX] `sprite_load_path` issue #174
 * [FIX] LiveReload is broken in v1.25 because we add rspec test and use a wrong constant value #176
 
 ### 1.25 2013-04-30
