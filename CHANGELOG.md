@@ -1,5 +1,14 @@
 ### LATEST:
 
+### 1.27 2013-08-13
+
+* [ADD] Compass.app now tells you the version number of extensions
+* [UPDATE] Use Sass 3.2.10
+* [UPDATE] Use susy 1.0.9, zurb-foundation 4.3.1, html5-boilerplate 2.1.0, h5bp 0.1.1, bootstrap-sass 2.3.2.1
+* [UPDATE] Use slim 2.0.0 , haml 4.0.3, also fix #160
+* [UPDATE] Use SWT 4.3
+* [UPDATE] Use tilt 1.4.1, temple 0.6.5
+
 ### 1.26 2013-05-03
 
 * [FIX] `sprite_load_path` issue #174
