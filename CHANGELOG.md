@@ -19,7 +19,7 @@ If you have encountered any issue, please let us know.
 * [UPDATE] Sass 3.4.1, Compass 1.0.0, Susy 2.1.3
 * [UPDATE] extensions:
 	* bootstrap-sass 3.2.0.1
-	* h5bp 0.1.2
+	* compass-h5bp 0.1.2
 	* susy 2.1.3
 	* zurb foundation 5.3.0
 * [ADD] sassy-maps 0.4.0, breakpoint 2.5.0, normalize 1.5
