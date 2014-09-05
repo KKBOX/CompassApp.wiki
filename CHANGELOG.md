@@ -2,7 +2,7 @@
 
 ### 1.28 2014-09-05
 
-Compass.app v1.28 is released with Sass 3.4.1 and Compass 1.0 support, and comes with sorucemap support, favorite project, and more. Please ensure you have Java 7+ installed. Java 6 is no longer supported.
+Compass.app v1.28 is released with Sass 3.4.1 and Compass 1.0 support, and comes with sourcemap support, favorite project, and more. Please ensure you have Java 7+ installed. Java 6 is no longer supported.
 
 Compass.app v1.28 has been tested in 
 
