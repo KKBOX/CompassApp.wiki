@@ -4,7 +4,7 @@
 
 * [UPDATE] JRuby 1.7.19
 * [UPDATE] Sass 3.4.13, Compass 1.0.3
-* [FIX] various watch & livereload related issues like #277, #278, #281, #287
+* [FIX] various watch & livereload related issues like #267, #277, #278, #281, #287
 * [FIX] native notification on OSX 10.10
 
 ### 1.28.1 2014-09-05
