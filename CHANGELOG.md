@@ -1,6 +1,6 @@
 ### LATEST:
 
-### 1.29 TBD
+### 1.29 2015-03-19
 
 * [UPDATE] JRuby 1.7.19
 * [UPDATE] Sass 3.4.13, Compass 1.0.3
