@@ -4,7 +4,7 @@ Previous: [[Sass Mode]]
 
 ### How do I get this application?
 
-* Buy it from from http://compass.handlino.com/ (30% sales to UMDF). Once you bought it, We will send an email with download links to **your PayPal's email address**. You will also get 1.x updates for free. If you have any problem, please contact us @compass_app on twitter or contact@kktix.com.
+* Buy it from from http://compass.handlino.com/ (30% sales to UMDF). Once you bought it, We will send an email with download links to **your PayPal's email address**. You will also get 1.x updates for free. If you have any problem, please contact us @compass_app on twitter or compassapp@kkbox.com.
 * If you have contributed to Sass/Compass in any form (maintainer/extension author/others), please mail us to get a free copy.
 * If you *really* don't want to send money via PayPal, You can mail us, and buy us or @chriseppstein a beer *someday*.
 * Build it yourself.
