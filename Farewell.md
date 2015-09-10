@@ -12,6 +12,6 @@ One year later, we added more features to improve our HTML prototyping process. 
 
 But since Compass.app and Fire.app were originally written in Java to be cross-platform, it feels outdated and hard to support all operating systems in these days. We have decided to discontinue the development.
 
-While we will no longer provide the official built versions, the community will still be around and the software has always been open source! If you are interested in taking up as maintainer, please let us know (compassapp@kkbox.com / [@compass_app](https://twitter.com/compass_app)).
+While we will no longer provide the official built versions, the community will still be around and the software has always been open source! If you are interested in taking up as maintainer, please let us know compassapp@kkbox.com / [@compass_app](https://twitter.com/compass_app).
 
 Thanks to everyone who gave Compass.app & Fire.app a shot.
