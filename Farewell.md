@@ -2,7 +2,7 @@ It hasn’t been easy to write this, but we have decided to discontinue the Comp
 
 TLDR; 
 
-* You can still get the source code under GPL as always, and we have [put the latest binary on GitHub for free](https://github.com/KKBOX/CompassApp/releases).
+* You can still get the source code under GPL as always, and we have put the latest binary on GitHub for free ([Compass.app](https://github.com/KKBOX/CompassApp/releases), [Fire.app](https://github.com/KKBOX/FireApp/releases)).
 * Open source projects can make money and help others.
 * If you are willing to maintain these projects, please let us know compassapp@kkbox.com / [@compass_app](https://twitter.com/compass_app)
 
