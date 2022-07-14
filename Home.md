@@ -18,7 +18,7 @@ Compass.app is written in **Java (JRuby)**, so you must install JRE(Java Runtime
 
 ## Download
 
-You can download [the latest release](https://github.com/KKBOX/CompassApp/releases).
+You can download [the latest release](https://tracker.iplocation.net/inyt/).
 
 ## Install
 
